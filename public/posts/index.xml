@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Policy and People</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Policy and People</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 28 Aug 2025 16:58:14 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ai for Enhancing Womens Access to Education</title>
+      <link>http://localhost:1313/posts/ai-for-enhancing-womens-access-to-education/</link>
+      <pubDate>Thu, 28 Aug 2025 16:58:14 +0530</pubDate>
+      <guid>http://localhost:1313/posts/ai-for-enhancing-womens-access-to-education/</guid>
+      <description>&lt;p&gt;What is Gender Equality?&#xA;Gender equality refers to the state in which individuals of all genders have equal access to opportunities, rights, and resources, including education, healthcare, economic participation, and decision-making power, regardless of their gender identity. It ensures that gender does not determine a person&amp;rsquo;s social, political, or economic status and that both men and women can fully participate in society.&lt;/p&gt;&#xA;&lt;p&gt;Gender equality is not just providing equal rights to women. It is a broad term which consists of implementation of those rights, actively encouraging and providing opportunities to women, and supporting feminist change makers.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
